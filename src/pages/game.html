@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="stylesheet" href="../styles/index.css">
+  <script src="../js/cardGrid.js" differ></script>
+  <title>Result - High & Low</title>
+</head>
+<body class="min-h-screen bg-gray-900 text-white">
+
+  <div class="min-h-screen w-full flex flex-col items-center justify-center p-4">
+  
+    <header class="w-3xl py-4 px-2 flex flex-row items-center justify-between">
+      <h1 class="text-2xl">High & Low</h1>
+
+      <div class="tracking-wide flex flex-row items-center justify-center gap-6 text-2xl bg-amber-500 p-2">
+        <span>Round</span>
+        <span>4</span>
+      </div>
+    </header>
+  
+    <main id="game-page" class="game ">
+
+      <!-- Card deck grid -->
+      <section id="card-deck" class="flex flex-col gap-1">
+        <!-- Spade -->
+        <div id="spade" class="flex flex-row gap-1">
+          <div class="card-wrapper active">
+            <img class="w-10 block" src="../assets/images/spade/spades02.png" alt="">
+          </div>
+        </div>
+
+        <!-- Heart -->
+        <div id="heart" class="flex flex-row gap-1">
+          <div class="card-wrapper finished">
+            <img class="w-10 block" src="../assets/images/heart/hearts02.png" alt="">
+          </div>
+          <div class="card-wrapper finished">
+            <img class="w-10 block" src="../assets/images/heart/hearts02.png" alt="">
+          </div>
+        </div>
+
+        <!-- Spade -->
+        <div id="club" class="flex flex-row">
+          <div class="overlay">
+            <img class="w-10 block" src="../assets/images/club/club02.png" alt="">
+          </div>
+        </div>
+
+        <!-- Diamond -->
+        <div id="diamond" class="flex flex-row">
+          <div class="card-wrapper">
+            <img class="w-10 block" src="../assets/images/diamond/diamonds02.png" alt="">
+          </div>
+        </div>
+      </section>
+
+      <!-- Card Section -->
+      <section class="flex flex-row items-center justify-around gap-16 text-center">
+        <!-- PC Card -->
+        <figure class="block">
+          <img class="w-50 block" src="../assets/images/club/club01.png" alt="">
+          <figcaption>PC's Card</figcaption>
+        </figure>
+        <!-- Player's card -->
+        <figure class="block">
+          <img class="w-50 block" src="../assets/images/back.png" alt="">
+          <figcaption>PC's Card</figcaption>
+        </figure>
+      </section>
+
+      <!-- Button container -->
+      <div class="w-fitcontent flex flex-row items-center justify-around gap-4 pt-8">
+        <button class="w-80 bg-blue-500 hover:bg-blue-600 text-white font-bold py-2 px-4 rounded" type="button">Low</button>
+        <button class="w-80 bg-red-500 hover:bg-red-600 text-white font-bold py-2 px-4 rounded" type="button">High</button>
+      </div>
+
+
+    </main>
+
+  </div>
+</body>
+</html>

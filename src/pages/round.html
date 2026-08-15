@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <title>Round - High & Low</title>
+</head>
+<body class="min-h-screen bg-gray-900 text-white">
+
+  <div class="min-h-screen w-full flex flex-col items-center justify-center p-4">
+  
+    <header class="py-4 px-2">
+      <!-- Wind or lose -->
+      <h1 class="text-9xl">Win</h1>
+    </header>
+  
+    <main id="rule-page" class="rule">
+
+      <!-- Card Section -->
+      <section class="flex flex-row items-center justify-around gap-16 text-center">
+        <!-- PC Card -->
+        <figure class="block">
+          <img class="w-50 block" src="../assets/images/club/club01.png" alt="">
+          <figcaption>PC's Card</figcaption>
+        </figure>
+        <!-- Player's card -->
+        <figure class="block">
+          <img class="w-50 block" src="../assets/images/club/club01.png" alt="">
+          <figcaption>PC's Card</figcaption>
+        </figure>
+      </section>
+
+      <!-- Rule section -->
+      <section class="w-full flex flex-col items-center justify-center gap-8 py-4 px-2">
+        <div class="p-8 w-full bg-amber-500">
+          <p class="w-lg text-2xl font-bold text-center tracking-wide">
+            Streak 2
+          </p>
+        </div>
+  
+        <!-- Button container -->
+        <div class="flex flex-row gap-4">
+          <!-- <button class="bg-blue-500 hover:bg-blue-600 text-white font-bold py-2 px-4 rounded" type="button">Play again</button> -->
+          <button class="bg-blue-500 hover:bg-blue-600 text-white font-bold py-2 px-4 rounded" type="button">Continue</button>
+          <button class="bg-lime-500 hover:bg-lime-600 text-white font-bold py-2 px-4 rounded" type="button">See Result</button>
+        </div>
+      </section>
+
+    </main>
+
+  </div>
+  
+</body>
+</html>

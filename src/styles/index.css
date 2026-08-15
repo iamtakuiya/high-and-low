@@ -1,0 +1,16 @@
+.card-wrapper {
+  position: relative;
+
+  &.active {
+    background: rgba(153, 205, 50, 0.54);
+  }
+  
+  &.finished {
+    background: rgba(54, 57, 48, 0.54);
+  }
+
+  img {
+      position: relative;
+      z-index: -1;
+  }
+}
